@@ -809,6 +809,10 @@ html:not(.enhanced) :is(.release-vinyl, .release-drag, .release-meta) {
     background-image: linear-gradient(0deg, #210b10f5 4%, #2b0f13a6 40%, #390e1430 100%), url('portraits/red-microphone.webp');
     background-position: center, 71% 25%;
   }
+
+  .rico-home .footer-portal {
+    padding-block-end: max(4.55rem, calc(env(safe-area-inset-bottom) + 3.7rem));
+  }
 }
 
 .inner-hero {
