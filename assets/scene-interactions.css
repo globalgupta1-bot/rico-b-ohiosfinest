@@ -182,10 +182,6 @@
     translate: 0 calc((1 - var(--scroll-enter, 1)) * 2.7rem);
     opacity: calc(.38 + var(--scroll-enter, 1) * .62);
   }
-  html[data-scroll-origin] .about__bio > p {
-    translate: 0 calc((1 - var(--scroll-enter, 1)) * 1.8rem);
-    opacity: calc(.35 + var(--scroll-enter, 1) * .65);
-  }
   html[data-scroll-origin] .gallery__rail img {
     clip-path: inset(0 0 calc((1 - var(--scroll-enter, 1)) * 86%));
   }

@@ -322,11 +322,6 @@
   text-decoration: underline;
 }
 
-.rico-home .about__intro h2 {
-  --title-size: clamp(5.6rem, 13vw, 13.5rem);
-  line-height: .81;
-}
-
 .rico-home .footer__emblem {
   background: #d58456 url("portraits/roses-800.webp") 50% 35% / cover no-repeat;
   background-clip: text;
@@ -548,10 +543,6 @@
     --title-size: clamp(4.65rem, 28vw, 12rem);
   }
 
-  .rico-home .about__intro h2 {
-    --title-size: clamp(6.5rem, 24vw, 11rem);
-  }
-
   .rico-home .footer__emblem {
     font-size: clamp(9.5rem, 56vw, 17rem);
   }
@@ -739,10 +730,6 @@ html:not(.enhanced) :is(.release-vinyl, .release-drag, .release-meta) {
   --stamp-ink: var(--paper);
 }
 
-.about__paper .stamp--outline {
-  --stamp-ink: var(--ink);
-}
-
 .rico-home .archive__more {
   display: flex;
   inline-size: fit-content;
@@ -770,21 +757,62 @@ html:not(.enhanced) :is(.release-vinyl, .release-drag, .release-meta) {
 }
 
 .footer-portal {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 1.4rem;
-  inline-size: 100%;
-  padding: clamp(1.2rem, 4vw, 3.4rem);
-  border: 1px solid #a565577f;
-  background: radial-gradient(ellipse at 88% 25%, #65252b, #2a151b 74%);
+  display: grid;
+  align-items: end;
+  min-block-size: clamp(20rem, 33vw, 32rem);
+  margin-block-start: clamp(1.6rem, 4vw, 3.5rem);
+  padding: clamp(1.35rem, 5vw, 4.5rem);
+  border: 1px solid #c77364;
+  background: #4b1116;
+  background-image: linear-gradient(90deg, #250e13 0%, #381115e8 35%, #320e1340 82%), url('portraits/red-microphone.webp');
+  background-position: center, 67% 28%;
+  background-size: cover;
   color: var(--paper);
 }
 
+.footer-portal__content {
+  display: grid;
+  justify-items: start;
+  gap: clamp(1.35rem, 3vw, 2.25rem);
+}
+
 .footer-portal h2 {
-  font: 900 clamp(3.5rem, 9vw, 8.5rem)/.8 var(--display);
+  font: 900 clamp(4.1rem, 13vw, 12.5rem)/.78 var(--display);
   text-transform: uppercase;
+}
+
+.masthead__portal {
+  display: none;
+}
+
+.masthead a[href="#ohio-signal"] {
+  color: #ffc9a6;
+}
+
+@media (max-width: 42rem) {
+  .masthead {
+    grid-template-columns: 1fr auto auto;
+    gap: clamp(.5rem, 4vw, 1.25rem);
+  }
+
+  .masthead__portal {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: 44px;
+    font-size: .78rem;
+    font-weight: 700;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+  }
+
+  .footer-portal {
+    background-image: linear-gradient(0deg, #210b10f5 4%, #2b0f13a6 40%, #390e1430 100%), url('portraits/red-microphone.webp');
+    background-position: center, 71% 25%;
+  }
+
+  .rico-home .footer-portal {
+    padding-block-end: max(4.55rem, calc(env(safe-area-inset-bottom) + 3.7rem));
+  }
 }
 
 .inner-hero {

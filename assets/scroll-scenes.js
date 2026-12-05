@@ -7,8 +7,6 @@
   const motion = matchMedia("(prefers-reduced-motion: reduce)");
   const vinyl = document.querySelector("#vinyl");
   const recordStage = vinyl?.querySelector(".vinyl__pin");
-  const about = document.querySelector("#about");
-  const paper = about?.querySelector(".about__paper");
   const scenes = [...document.querySelectorAll("[data-scroll-enter], [data-scroll-pass], [data-scroll-leave]")].map((element) => ({
     element,
     enter: element.hasAttribute("data-scroll-enter"),
@@ -35,13 +33,8 @@
       top: pageTop(vinyl),
       distance: Math.max(1, vinyl.offsetHeight - recordStage.offsetHeight)
     };
-    const biography = paper && {
-      top: pageTop(about),
-      distance: Math.max(1, paper.getBoundingClientRect().top - about.getBoundingClientRect().top - viewport)
-    };
-
     return {
-      viewport, maximum, record, biography,
+      viewport, maximum, record,
       scenes: scenes.map((scene) => {
         const bounds = scene.element.getBoundingClientRect();
         const top = bounds.top + position;
@@ -64,7 +57,7 @@
     if (motion.matches) return;
     const position = scrollY;
     if (!geometry) geometry = measure(position);
-    const { record, biography, viewport, maximum } = geometry;
+    const { record, viewport, maximum } = geometry;
 
     if (record) {
       const passage = clamp((position - record.top) / record.distance);
@@ -75,7 +68,6 @@
       write(vinyl, "--sleeve-in", phase(passage, .25, .79));
       write(vinyl, "--record-exit", phase(passage, .79, 1));
     }
-    if (biography) write(about, "--bio-progress", ease(clamp((position - biography.top) / biography.distance)));
     if (showProgress) write(root, "--scroll-progress", maximum ? clamp(position / maximum) : 0);
 
     for (const scene of geometry.scenes) {
@@ -110,7 +102,7 @@
   document.fonts?.ready.then(invalidate);
   if ("ResizeObserver" in window) {
     const observer = new ResizeObserver(invalidate);
-    const observed = new Set([root, vinyl, recordStage, about, paper, ...scenes.map(({ element }) => element)]);
+    const observed = new Set([root, vinyl, recordStage, ...scenes.map(({ element }) => element)]);
     observed.forEach((element) => {
       if (element) observer.observe(element);
     });
