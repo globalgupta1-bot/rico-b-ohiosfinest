@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Play Rose Run, a chessboard puzzle on the Rico B. Ohiosfinest artist site. Collect the roses and reach the record.">
+  <meta name="theme-color" content="#181417">
+  <title>Rose Run | Rico B. Ohiosfinest</title>
+  <link rel="preload" href="./assets/humane-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./assets/site.css">
+  <link rel="stylesheet" href="./assets/rose-run.css">
+  <script src="./assets/scroll-scenes.js" defer></script>
+  <script src="./assets/rose-run.js" defer></script>
+</head>
+<body class="rose-page" data-scroll-progress>
+  <a class="skip-link" href="#rose-board">Skip to the puzzle</a>
+  <div class="rose-progress" aria-hidden="true"></div>
+  <header class="rose-header rose-shell">
+    <a class="rose-brand" href="./index.html">
+      <span class="monogram" aria-hidden="true">RB</span>
+      <span>Rico B. Ohiosfinest</span>
+    </a>
+    <a class="rose-back" href="./index.html#studio">Back to the artist site</a>
+  </header>
+
+  <main class="rose-shell rose-layout" aria-labelledby="rose-title">
+    <div class="rose-intro">
+      <h1 id="rose-title">Rose <em>Run</em></h1>
+      <p>Guide the pawn around the thorns. Collect every rose to unlock the record.</p>
+    </div>
+
+    <section class="rose-game" aria-labelledby="stage-title" data-game>
+      <header class="rose-game__head">
+        <div>
+          <p class="rose-stage" data-stage-count>Board 1 of 3</p>
+          <h2 id="stage-title" data-stage-title>First Move</h2>
+        </div>
+        <dl class="rose-stats">
+          <div><dt>Roses</dt><dd data-score>0/3</dd></div>
+          <div><dt>Moves left</dt><dd data-moves>15</dd></div>
+        </dl>
+      </header>
+
+      <div class="rose-board-frame">
+        <div class="rose-board" id="rose-board" tabindex="0" role="group" aria-label="Rose Run board" aria-describedby="rose-directions rose-board-summary" aria-keyshortcuts="ArrowUp ArrowRight ArrowDown ArrowLeft" data-board></div>
+      </div>
+      <p class="sr-only" id="rose-board-summary" data-board-summary></p>
+      <p class="rose-status" role="status" aria-live="polite" aria-atomic="true" data-status>Collect the three roses, then reach the record.</p>
+
+      <div class="rose-controls">
+        <div class="rose-dpad" aria-label="Move one square" role="group">
+          <button type="button" data-move="up" aria-label="Move up"><span aria-hidden="true">↑</span></button>
+          <button type="button" data-move="left" aria-label="Move left"><span aria-hidden="true">←</span></button>
+          <button type="button" data-move="down" aria-label="Move down"><span aria-hidden="true">↓</span></button>
+          <button type="button" data-move="right" aria-label="Move right"><span aria-hidden="true">→</span></button>
+        </div>
+        <div class="rose-actions">
+          <button class="rose-action" type="button" data-undo aria-disabled="true">Undo</button>
+          <button class="rose-action" type="button" data-reset>Restart board</button>
+          <button class="rose-action rose-action--next" type="button" data-next hidden>Next board</button>
+        </div>
+      </div>
+
+      <p class="rose-directions" id="rose-directions">Focus the board to use the arrow keys, use the direction buttons, or tap an adjacent square.</p>
+      <noscript><p class="rose-directions">Enable JavaScript to play Rose Run.</p></noscript>
+    </section>
+
+    <figure class="rose-photo grain" data-scroll-enter data-scroll-pass>
+      <img src="./assets/portraits/roses-1280.webp" srcset="./assets/portraits/roses-800.webp 800w, ./assets/portraits/roses-1280.webp 1280w" sizes="(max-width: 52rem) 90vw, 38vw" width="1280" height="958" alt="Rico B. Ohiosfinest seated among red roses" decoding="async">
+    </figure>
+  </main>
+
+  <footer class="rose-footer rose-shell" data-scroll-enter>
+    <a href="./index.html">Rico B. Ohiosfinest</a>
+    <a href="./videos.html">Watch the videos</a>
+    <a href="https://rico-b-the-ohio-signal.globalgupta14.chatgpt.site/" target="_blank" rel="noopener noreferrer">The Ohio Signal portal</a>
+  </footer>
+</body>
+</html>
