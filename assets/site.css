@@ -74,7 +74,7 @@ section[id], footer { scroll-margin-block-start: 1rem; }
   .stamp--paper:hover, .stamp--outline:hover { background: var(--orange); }
 }
 .stamp:focus-visible { outline-color: light-dark(var(--ink), var(--paper)); }
-.orange-field .stamp:focus-visible, .about__paper .stamp:focus-visible { outline-color: var(--ink); }
+.orange-field .stamp:focus-visible { outline-color: var(--ink); }
 .square-control { display: grid; place-items: center; flex: 0 0 2.75rem; inline-size: 2.75rem; block-size: 2.75rem; padding: 0; border: 1px solid currentColor; background: transparent; color: inherit; font: 400 1.65rem/1 var(--body); transition: opacity .2s, color .2s, background-color .2s; }
 .square-control:hover:enabled { color: var(--ink); background: var(--orange); border-color: var(--orange); }
 .square-control:disabled { opacity: .34; }
@@ -246,27 +246,6 @@ html.enhanced .release-deck.is-dragging .release-stage { cursor: grabbing; user-
 .archive-item__copy p:last-child { max-inline-size: 24ch; }
 
 /* Artist portrait strip and footer */
-.about { padding-block-end: clamp(2.65rem, 7vw, 7rem); overflow: clip; background: var(--ink); }
-.about__splash { display: grid; position: relative; place-items: center; padding-block: clamp(2rem, 9vw, 8rem) clamp(4rem, 11vw, 10rem); }
-.monogram--about { font-size: clamp(12rem, 43vw, 41rem); }
-@supports (animation-timeline: view()) {
-  @media (prefers-reduced-motion: no-preference) {
-    .monogram--about {
-      animation: monogram-out linear both;
-      animation-timeline: view();
-      animation-range: exit 0% exit 82%;
-    }
-    @keyframes monogram-out {
-      from { transform: skewX(-8deg); }
-      to { transform: translateY(2.1rem) skewX(-8deg) scale(.92); opacity: .62; }
-    }
-  }
-}
-.about__paper { position: relative; padding: clamp(1.4rem, 5.1vw, 5.2rem); background: var(--paper); color: var(--ink); }
-.about__intro { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(1.7rem, 5.8vw, 7rem); }
-.about__intro h2 { --title-size: clamp(6rem, 17vw, 16rem); text-align: start; }
-.about__bio { font-weight: 700; font-size: clamp(1.17rem, 2.25vw, 2.08rem); line-height: 1.22; }
-.about__bio p + p { margin-block-start: .7em; }
 .button-row { display: flex; flex-wrap: wrap; gap: .56rem; margin-block-start: clamp(1.3rem, 3.7vw, 3.5rem); }
 .gallery { margin-block-start: clamp(2.4rem, 8vw, 7rem); }
 .gallery__head { display: flex; align-items: center; justify-content: space-between; gap: .8rem; margin-block-end: 1.05rem; }
@@ -340,8 +319,6 @@ dialog::backdrop { background: #0c090bda; backdrop-filter: blur(6px); }
   .archive-item { grid-template-columns: minmax(0,1fr); }
   .archive-item__image { max-inline-size: 20rem; }
   .archive-item__copy { padding-block-start: .85rem; }
-  .about__intro { grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); }
-  .about__intro h2 { --title-size: clamp(5.7rem, 14vw, 11rem); }
 }
 @media (max-width: 42rem) {
   .masthead { grid-template-columns: 1fr 1fr; min-block-size: 4.25rem; }
@@ -377,8 +354,6 @@ dialog::backdrop { background: #0c090bda; backdrop-filter: blur(6px); }
   .archive-item__copy h3 { font-size: 1.17rem; }
   .archive-item__copy .eyebrow { font-size: .72rem; }
   .archive-item__copy p:last-child { font-size: .92rem; }
-  .about__intro { grid-template-columns: 1fr; }
-  .about__intro h2 { --title-size: clamp(7rem, 25vw, 12rem); }
   .gallery__rail { grid-auto-columns: 70%; }
   .footer__grid { grid-template-columns: 1fr 1fr; margin-block: 1.9rem 3rem; }
   .footer__emblem { grid-column: 1/-1; grid-row: 1; font-size: clamp(11rem,65vw,18rem); }
