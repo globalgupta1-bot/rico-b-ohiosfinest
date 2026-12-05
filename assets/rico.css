@@ -1,0 +1,1039 @@
+:root {
+  --ink: #1b1316;
+  --black: #110b0e;
+  --paper: #f6e7d8;
+  --orange: #f6a177;
+  --rust: #b8533b;
+  --edge: clamp(1.1rem, 4vw, 5rem);
+  color-scheme: dark;
+}
+
+.route-alias {
+  display: block;
+  block-size: 0;
+}
+
+.rico-home .monogram {
+  padding-inline-end: .04em;
+  letter-spacing: -.017em;
+}
+
+.rico-home .hero {
+  background: #360b0b;
+}
+
+.hero picture {
+  position: absolute;
+  inset: 0;
+}
+
+.rico-home .hero__image {
+  inline-size: 100%;
+  block-size: 100%;
+  object-position: 50% 16%;
+}
+
+.rico-home .hero__veil {
+  background:
+    linear-gradient(90deg, #14070be0, #22090c97 23%, #22090c38 43%, transparent 60%),
+    linear-gradient(180deg, #19090d78, transparent 19%, transparent 73%, #14070bdb);
+}
+
+.rico-home .hero__body {
+  align-items: end;
+  padding-block: 4.75rem clamp(5.55rem, 11vh, 9rem);
+}
+
+.rico-home .hero__role {
+  color: #f8c7aa;
+  letter-spacing: .18em;
+}
+
+.rico-home .hero__title {
+  font-size: clamp(7rem, min(18vw, 30vh), 21rem);
+  margin-block-end: clamp(.95rem, 3.3vh, 2.5rem);
+}
+
+.rico-home .hero__copy {
+  max-inline-size: 100%;
+}
+
+.rico-home .hero__foot {
+  color: var(--paper);
+  padding-inline-end: 4.2rem;
+}
+
+.rico-home .audio-launch {
+  text-decoration: none;
+}
+
+.rico-home.hero-visible .audio-launch {
+  inset-block-end: max(1rem, env(safe-area-inset-bottom));
+  inset-inline-end: max(var(--edge), env(safe-area-inset-right));
+}
+
+.rico-home .orange-field {
+  background: #d8846c;
+  background-image:
+    radial-gradient(ellipse at 48% 11%, #f4aa80b0, transparent 51%),
+    radial-gradient(ellipse at 81% 68%, #f6ad82a6, transparent 50%),
+    radial-gradient(ellipse at 1% 38%, #bd574bb5, transparent 55%);
+}
+
+.rico-home .vinyl {
+  scroll-margin-block-start: 0;
+  background: radial-gradient(ellipse at center, #e6937490, #b34b392e 66%, #76282a44);
+}
+
+.vinyl__cue.shell {
+  inset-inline: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  text-align: end;
+}
+
+.vinyl__mark > span,
+.vinyl__cue.shell > :is(span, a) {
+  padding: .27rem .55rem;
+  background: #241213e8;
+  color: #fff1dd;
+}
+
+.vinyl__cue.shell > span {
+  text-align: start;
+}
+
+.rico-home .vinyl__cue.shell {
+  padding-inline-end: 4rem;
+}
+
+.vinyl__cue.shell > a {
+  text-decoration: none;
+}
+
+.vinyl__cue.shell > a:hover {
+  text-decoration: underline;
+}
+
+.rico-home .vinyl__type {
+  font-size: clamp(2.35rem, 8.7vw, 8.6rem);
+  transform: translateY(-15%);
+}
+
+.rico-home .vinyl__label-top {
+  inset-block-start: 9%;
+}
+
+.rico-home .vinyl__label-bottom {
+  inset-block-end: 10%;
+}
+
+.rico-home .vinyl__sleeve img {
+  object-position: center;
+}
+
+.rico-home .tracks__body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(13rem, 25%);
+  margin-block-start: clamp(2.5rem, 6.3vw, 6.5rem);
+}
+
+.rico-home .tracks > .stamp {
+  display: flex;
+  inline-size: fit-content;
+  margin-inline: auto;
+}
+
+.track__title small {
+  display: block;
+  padding-block-start: .4rem;
+  font: 700 .85rem/1.15 var(--body);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.rico-home .track {
+  min-block-size: 6rem;
+}
+
+.rico-home .extras {
+  --title-size: clamp(4.2rem, 28.5vw, 29rem);
+  padding-block-start: clamp(3rem, 7vw, 7rem);
+}
+
+.rico-home .extra-card__visual {
+  inline-size: 100%;
+  border-color: #3d1c12a0;
+}
+
+.rico-home .extra-card__visual::before {
+  background: none;
+}
+
+.rico-home .extra-card__visual img {
+  object-position: 50% 36%;
+}
+
+.rico-home .platforms {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.platform-icon--apple, .platform-icon--spotify, .platform-icon--youtube, .platform-icon--reverbnation {
+  inline-size: 2rem;
+  block-size: 2rem;
+}
+
+.platform-icon--apple {
+  display: grid;
+  place-items: center;
+  border: 2px solid currentColor;
+  border-radius: .53rem;
+}
+
+.platform-icon--apple::before {
+  content: "♪";
+  font: 700 1.55rem/1 var(--body);
+}
+
+.platform-icon--spotify {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--ink);
+  color: #e8a06d;
+}
+
+.platform-icon--spotify::before {
+  inline-size: 1.35rem;
+  block-size: .3rem;
+  border-block-start: 2px solid currentColor;
+  border-radius: 50%;
+  content: "";
+  transform: rotate(9deg) translateY(-.22rem);
+  box-shadow: 0 .29rem 0 -.03rem currentColor, 0 .52rem 0 -.08rem currentColor;
+}
+
+.platform-icon--youtube {
+  display: grid;
+  place-items: center;
+  block-size: 1.45rem;
+  border-radius: .43rem;
+  background: var(--ink);
+}
+
+.platform-icon--youtube::before {
+  content: "";
+  border-block: .3rem solid transparent;
+  border-inline-start: .53rem solid #e8a06d;
+}
+
+.studio-feature {
+  padding-block: clamp(2.4rem, 7vw, 7rem) clamp(1rem, 2vw, 2.1rem);
+}
+
+.studio-feature__stage {
+  position: relative;
+  display: grid;
+  align-items: end;
+  min-block-size: clamp(27rem, 52vw, 55rem);
+  overflow: clip;
+  background: #141718;
+  color: var(--paper);
+}
+
+.studio-feature__stage > img {
+  position: absolute;
+  inset: 0;
+  block-size: 100%;
+  object-fit: cover;
+  object-position: center 38%;
+}
+
+.studio-feature__stage::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  background: linear-gradient(0deg, #0d0b0bea, #0d0b0bb4 21%, transparent 63%);
+  pointer-events: none;
+}
+
+.studio-feature__copy {
+  z-index: 2;
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(15rem, 24%);
+  align-items: end;
+  gap: clamp(1.3rem, 4vw, 4rem);
+  padding: clamp(1.3rem, 4.5vw, 4.6rem);
+}
+
+.studio-feature__copy .eyebrow {
+  margin-block-end: .8rem;
+  color: #f2b894;
+}
+
+.studio-feature__copy .display-title {
+  --title-size: clamp(4.2rem, 14vw, 14rem);
+  text-align: start;
+  line-height: .81;
+}
+
+.studio-feature__copy > div:last-child > p {
+  max-inline-size: 24ch;
+  margin-block-end: .95rem;
+}
+
+.rico-home .live {
+  --title-size: clamp(6.2rem, 46vw, 42rem);
+}
+
+.rico-home .releases {
+  --title-size: clamp(4.7rem, 26vw, 27rem);
+}
+
+.rico-home .release-cover a::after {
+  background: none;
+}
+
+.release-actions {
+  display: grid;
+  justify-items: end;
+  justify-self: end;
+  gap: .55rem;
+}
+
+.rico-home .release-meta__title h3 {
+  font-size: clamp(2.7rem, 5.25vw, 5.4rem);
+}
+
+.rico-home .archive {
+  --title-size: clamp(5rem, 30vw, 30rem);
+}
+
+.rico-home .archive-item__copy h3 a {
+  text-decoration: none;
+}
+
+.rico-home .archive-item__copy h3 a:hover,
+.rico-home .archive-item__copy h3 a:focus-visible {
+  text-decoration: underline;
+}
+
+.rico-home .about__intro h2 {
+  --title-size: clamp(5.6rem, 13vw, 13.5rem);
+  line-height: .81;
+}
+
+.rico-home .footer__emblem {
+  background: #d58456 url("portraits/roses-800.webp") 50% 35% / cover no-repeat;
+  background-clip: text;
+  -webkit-background-clip: text;
+  font-size: clamp(8.5rem, 32vw, 27rem);
+  letter-spacing: -.035em;
+}
+
+.media-dialog {
+  inline-size: min(100% - 2rem, 60rem);
+  max-inline-size: 100%;
+  max-block-size: calc(100dvh - 1.5rem);
+  padding: clamp(.9rem, 2vw, 1.35rem);
+  border: 1px solid #b28b78;
+  background: #20171b;
+  color: var(--paper);
+  box-shadow: 0 1.25rem 6rem #060205cc;
+}
+
+.media-dialog__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-block-end: .9rem;
+}
+
+.media-dialog__head h2 {
+  font: 700 1.2rem/1.2 var(--body);
+}
+
+.media-dialog iframe {
+  display: block;
+  inline-size: 100%;
+  aspect-ratio: 16 / 9;
+  max-block-size: 71dvh;
+  background: #0e0d0e;
+  border: 0;
+}
+
+.media-dialog__foot {
+  display: flex;
+  min-block-size: 2.75rem;
+  align-items: center;
+  justify-content: end;
+  margin-block-start: .85rem;
+}
+
+.rico-home .footer__base {
+  padding-inline-end: 4.2rem;
+}
+
+.rico-home .audio-dock {
+  padding: 1rem;
+  inset-inline-end: max(1rem, env(safe-area-inset-right));
+  background: #22171b;
+}
+
+.audio-dock audio {
+  display: block;
+  inline-size: 100%;
+  block-size: 3rem;
+}
+
+.audio-dock__head .eyebrow {
+  color: #efb695;
+  margin-block-end: .17rem;
+}
+
+.audio-dock__status {
+  margin-block-start: .65rem;
+  color: #ffcdad;
+}
+
+.audio-dock__foot a img {
+  inline-size: auto;
+  block-size: 2.5rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html[data-scroll-origin] .rico-home::before {
+    position: fixed;
+    z-index: 12;
+    inset: 0 0 auto;
+    block-size: 2px;
+    background: #ef965f;
+    content: "";
+    pointer-events: none;
+    transform: scaleX(var(--scroll-progress, 0));
+    transform-origin: left;
+  }
+
+  html[data-scroll-origin] .rico-home .vinyl {
+    --record-runway: clamp(27rem, 94svh, 60rem);
+    --disc-size: min(74vw, 72svh, 48rem);
+  }
+
+  html[data-scroll-origin] .rico-home .vinyl__record {
+    translate: 0 calc(var(--disc-seat, 0) * -6.5dvh - var(--record-exit, 0) * 5dvh);
+    scale: calc(3.03 - var(--disc-pull, 0) * 1.96 - var(--disc-seat, 0) * .09);
+  }
+
+  html[data-scroll-origin] .rico-home .vinyl__sleeve {
+    inline-size: min(69vw, 68svh, 44rem);
+    translate: 0 calc((1 - var(--sleeve-in, 0)) * 91dvh + 2dvh - var(--record-exit, 0) * 4dvh);
+    rotate: 0deg;
+    scale: 1;
+    opacity: clamp(0, calc(var(--sleeve-in, 0) * 8), 1);
+  }
+
+  html[data-scroll-origin] .rico-home .studio-feature__stage {
+    clip-path: inset(calc((1 - var(--scroll-enter, 1)) * 18%) 0 0);
+  }
+
+  html[data-scroll-origin] .rico-home .studio-feature__stage img {
+    transform: translateY(calc((var(--scroll-pass, .5) - .5) * 8%)) scale(1.08);
+  }
+
+  html[data-scroll-origin] .studio-feature__stage .studio-feature__copy {
+    translate: 0 calc((1 - var(--scroll-enter, 1)) * 1.5rem);
+    opacity: calc(.4 + var(--scroll-enter, 1) * .6);
+  }
+
+  html[data-scroll-origin] .studio-feature__stage:focus-within {
+    --scroll-enter: 1 !important;
+  }
+}
+
+@media (max-width: 48rem) {
+  .rico-home .studio-feature__copy {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .rico-home .studio-feature__copy .display-title {
+    --title-size: clamp(5rem, 18vw, 10rem);
+  }
+}
+
+@media (max-width: 42rem) {
+  .rico-home .hero {
+    min-block-size: min(39rem, 100svh);
+  }
+
+  .rico-home .hero__image {
+    object-position: 50% 32%;
+  }
+
+  .rico-home .hero__veil {
+    background: linear-gradient(180deg, #1e0c1282 0%, transparent 20%, transparent 32%, #20080d22 45%, #190509b9 77%, #13060aef 100%);
+  }
+
+  .rico-home .hero__body {
+    padding-block: 3.9rem 4.65rem;
+  }
+
+  .rico-home .hero__title {
+    font-size: clamp(5.55rem, min(25vw, 22vh), 12rem);
+  }
+
+  .rico-home .hero__foot {
+    gap: .4rem;
+    letter-spacing: .07em;
+    padding-inline-end: 3rem;
+  }
+
+  .rico-home.hero-visible .audio-launch {
+    inline-size: 2.65rem;
+    inset-block-end: max(.55rem, env(safe-area-inset-bottom));
+  }
+
+  .rico-home .track-list {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.2rem;
+  }
+
+  .rico-home .track__title {
+    font-size: clamp(2.65rem, 10vw, 4.5rem);
+  }
+
+  .rico-home .track__meta span:first-child {
+    display: block;
+  }
+
+  .rico-home .studio-feature__stage {
+    min-block-size: min(36rem, 72svh);
+  }
+
+  .rico-home .studio-feature__stage > img {
+    object-position: 49% 44%;
+  }
+
+  .rico-home .platforms {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    justify-items: stretch;
+  }
+
+  .rico-home .platforms a {
+    font-size: .84rem;
+  }
+
+  .rico-home .extras__rail {
+    grid-auto-columns: 74vw;
+    margin-inline: calc(-1 * var(--edge));
+    padding-inline: var(--edge);
+    scroll-padding-inline: var(--edge);
+  }
+
+  .rico-home .releases {
+    --title-size: clamp(3.85rem, 25vw, 11rem);
+  }
+
+  .release-actions {
+    grid-column: 1 / -1;
+    justify-items: center;
+    justify-self: center;
+  }
+
+  .rico-home .archive {
+    --title-size: clamp(4.65rem, 28vw, 12rem);
+  }
+
+  .rico-home .about__intro h2 {
+    --title-size: clamp(6.5rem, 24vw, 11rem);
+  }
+
+  .rico-home .footer__emblem {
+    font-size: clamp(9.5rem, 56vw, 17rem);
+  }
+}
+
+@media (max-width: 42rem) and (prefers-reduced-motion: no-preference) {
+  html[data-scroll-origin] .rico-home .vinyl {
+    --disc-size: min(77vw, 58svh);
+    --record-runway: clamp(20rem, 67svh, 37rem);
+  }
+
+  html[data-scroll-origin] .rico-home .vinyl__sleeve {
+    inline-size: min(75vw, 56svh);
+  }
+
+  html[data-scroll-origin] .rico-home .vinyl__cue {
+    inset-block-end: max(1.5rem, env(safe-area-inset-bottom));
+  }
+}
+
+@media (orientation: landscape) and (max-height: 35rem) {
+  .rico-home .hero {
+    min-block-size: 0;
+  }
+
+  .rico-home .hero__image {
+    object-position: center top;
+  }
+
+  .rico-home .hero__body {
+    align-items: center;
+    padding-block: 3.7rem 3.35rem;
+  }
+
+  .rico-home .hero__role {
+    margin-block-end: .55rem;
+    font-size: .78rem;
+  }
+
+  .rico-home .hero__title {
+    font-size: clamp(4.4rem, 23svh, 8rem);
+    margin-block-end: .8rem;
+  }
+
+  .rico-home .hero__foot {
+    padding-block: .2rem .36rem;
+  }
+
+  .rico-home.hero-visible .audio-launch {
+    inset-block-end: max(.42rem, env(safe-area-inset-bottom));
+  }
+}
+
+@media (forced-colors: active) {
+  .rico-home .footer__emblem {
+    background: none;
+    color: CanvasText;
+  }
+}
+
+/* Keep every release link reachable when the interactive deck is unavailable. */
+html:not(.enhanced) .release-fan {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(.65rem, 2.4vw, 2rem);
+  inline-size: min(100% - var(--edge) * 2, 65rem);
+  block-size: auto;
+  margin-inline: auto;
+  perspective: none;
+}
+
+html:not(.enhanced) .release-cover {
+  position: relative;
+  inset: auto;
+  inline-size: 100%;
+  transform: none;
+  filter: none;
+}
+
+html:not(.enhanced) :is(.release-vinyl, .release-drag, .release-meta) {
+  display: none;
+}
+
+.desktop-nav a[aria-current="page"] {
+  color: var(--orange);
+  text-decoration: underline;
+  text-underline-offset: .35em;
+}
+
+.button-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .65rem;
+}
+
+.hero .button-row .stamp--outline {
+  --stamp-bg: #190a0fa6;
+}
+
+.hero .button-row .stamp--outline:hover {
+  --stamp-bg: var(--orange);
+}
+
+.rico-home .hero__foot {
+  justify-content: flex-start;
+}
+
+.rico-home .audio-launch {
+  color: var(--paper);
+  background: #1a0e13e8;
+}
+
+.rico-home .vinyl__disc {
+  border-color: #52222b83;
+  background:
+    repeating-radial-gradient(circle, #54242b45 0 1px, transparent 1px 3px, #ffd0ad40 3px 4px, transparent 4px 7px),
+    conic-gradient(from 36deg, #b9413e, #e99a73 9%, #a63738 19%, #d87958 30%, #6d2031 43%, #cf5c46 54%, #f9ac7b 64%, #a34242 73%, #bd4d43 86%, #e78b65 95%, #b9413e);
+  box-shadow: 0 2rem 4rem #4f171d85, inset 0 0 3rem #ffc4a755;
+}
+
+.rico-home .vinyl__disc::before {
+  border-color: #f8b190ad;
+}
+
+.rico-sleeve::before {
+  content: none;
+}
+
+.rico-home .track-list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: none;
+  grid-auto-flow: row;
+  gap: clamp(1.4rem, 3vw, 2.5rem) clamp(1.25rem, 3vw, 3rem);
+}
+
+.rico-home .track__title {
+  font-size: clamp(2.8rem, 4.15vw, 5.7rem);
+}
+
+.track-row {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  min-block-size: 100%;
+  gap: .2rem;
+}
+
+.track-stream {
+  inline-size: fit-content;
+  min-block-size: 2.75rem;
+  display: flex;
+  align-items: center;
+  padding-inline: .45rem;
+  font-weight: 700;
+  font-size: .92rem;
+  text-underline-offset: .23em;
+}
+
+.rico-home .track-portrait img {
+  aspect-ratio: 3 / 5;
+  object-fit: cover;
+  object-position: 58% center;
+}
+
+.rico-home .track-portrait {
+  position: sticky;
+  inset-block-start: clamp(1.5rem, 8svh, 5.75rem);
+  align-self: start;
+  box-shadow: 0 1.4rem 2.7rem #57292836;
+}
+
+.platform-icon--reverbnation {
+  display: grid;
+  place-items: center;
+  font-size: 1.75rem;
+}
+
+.platform-icon--reverbnation::before {
+  content: "★";
+}
+
+.release-actions .stamp--outline,
+.rico-inner .stamp--outline,
+.hero .stamp--outline {
+  --stamp-ink: var(--paper);
+}
+
+.about__paper .stamp--outline {
+  --stamp-ink: var(--ink);
+}
+
+.rico-home .archive__more {
+  display: flex;
+  inline-size: fit-content;
+  margin: clamp(2rem, 5vw, 4.5rem) auto 0;
+}
+
+.rico-home .archive-item__image img {
+  object-fit: cover;
+  object-position: center;
+}
+
+.footer__base > div {
+  display: flex;
+  gap: clamp(.55rem, 2vw, 1.4rem);
+  flex-wrap: wrap;
+}
+
+.portrait-section {
+  border-block-start: 1px solid #f6e7d83d;
+  padding-block: clamp(2.4rem, 6vw, 5rem);
+}
+
+.portrait-section .gallery {
+  margin-block-start: 0;
+}
+
+.footer-portal {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1.4rem;
+  inline-size: 100%;
+  padding: clamp(1.2rem, 4vw, 3.4rem);
+  border: 1px solid #a565577f;
+  background: radial-gradient(ellipse at 88% 25%, #65252b, #2a151b 74%);
+  color: var(--paper);
+}
+
+.footer-portal h2 {
+  font: 900 clamp(3.5rem, 9vw, 8.5rem)/.8 var(--display);
+  text-transform: uppercase;
+}
+
+.inner-hero {
+  min-block-size: clamp(21rem, 40vw, 33rem);
+  display: grid;
+  align-items: end;
+  padding-block: 6.7rem clamp(2.3rem, 6vw, 5.5rem);
+  background: #3a121a;
+  background-image: linear-gradient(90deg, #220d13 0%, #2c1118ec 32%, #2a12189c 65%, #190a0cd6 100%), url('portraits/red-microphone.webp');
+  background-position: center, center 16%;
+  background-size: cover;
+  border-block-end: 1px solid #ba736280;
+}
+
+.press-page .inner-hero {
+  background-image: linear-gradient(90deg, #260d16 0%, #2c1118eb 44%, #2a121835 77%, #190a0c86 100%), url('portraits/lenses.webp');
+}
+
+.privacy-page .inner-hero {
+  min-block-size: 0;
+  background-image: linear-gradient(112deg, #260d16, #4a1e27 95%);
+}
+
+.inner-hero h1 {
+  margin-block: .12em .16em;
+  font: 900 clamp(6.25rem, 19vw, 21rem)/.75 var(--display);
+  text-transform: uppercase;
+}
+
+.inner-home-link {
+  color: #ffbd9b;
+  text-decoration: none;
+}
+
+.inner-home-link:hover {
+  text-decoration: underline;
+}
+
+.video-shelf {
+  padding-block: clamp(3.7rem, 7vw, 6.8rem);
+}
+
+.video-shelf > .display-title {
+  --title-size: clamp(4.2rem, 13vw, 11rem);
+  margin-block-end: clamp(1.75rem, 3.5vw, 3rem);
+  text-align: start;
+}
+
+.video-shelf--more {
+  border-block-start: 1px solid #f6e7d83d;
+}
+
+.video-shelf--more > .button-row {
+  margin-block-start: 2.4rem;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(2.3rem, 4.5vw, 4.75rem) clamp(1rem, 2vw, 2rem);
+}
+
+.video-card {
+  min-inline-size: 0;
+  display: grid;
+  grid-template-rows: auto 1fr;
+}
+
+.video-card--featured {
+  grid-template: 1fr / minmax(0, 2fr) minmax(17rem, 1fr);
+  margin-block-end: clamp(2.4rem, 5.5vw, 5.25rem);
+  background: #2b1a1f;
+  border: 1px solid #f6e7d83b;
+}
+
+.video-card__image {
+  display: block;
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #2e181e;
+}
+
+.video-card__image img {
+  block-size: 100%;
+  object-fit: cover;
+  transition: transform .65s var(--ease);
+}
+
+.video-card__image:is(:hover, :focus-visible) img {
+  transform: scale(1.046);
+}
+
+.video-card__image .record-play {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  inline-size: clamp(2.45rem, 3.9vw, 4rem);
+  transform: translate(-50%, -50%);
+}
+
+.video-card__image:is(:hover, :focus-visible) .record-play {
+  transform: translate(-50%, -50%) scale(1.12);
+}
+
+.video-card__duration {
+  position: absolute;
+  inset: auto .68rem .68rem auto;
+  padding: .14rem .45rem;
+  color: var(--paper);
+  background: #170f16eb;
+  font-size: .84rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.video-card__copy {
+  display: grid;
+  align-content: start;
+  gap: .65rem;
+  padding-block-start: 1.05rem;
+}
+
+.video-card--featured .video-card__copy {
+  align-content: center;
+  padding: clamp(1.25rem, 4vw, 4rem);
+}
+
+.video-card__copy h3 {
+  font: 900 clamp(2.75rem, 4.3vw, 4.25rem)/.88 var(--display);
+  letter-spacing: .018em;
+  text-transform: uppercase;
+}
+
+.video-card--featured .video-card__copy h3 {
+  font-size: clamp(4.25rem, 7.9vw, 8.5rem);
+}
+
+.video-card__copy .eyebrow {
+  color: #f5a882;
+  letter-spacing: .1em;
+}
+
+.video-card__note {
+  font-size: .89rem;
+}
+
+.standard-content {
+  padding-block: clamp(3.5rem, 8vw, 7rem);
+}
+
+.standard-content h2 {
+  margin-block-end: .48em;
+  font: 900 clamp(3.3rem, 7.4vw, 7.5rem)/.9 var(--display);
+  text-transform: uppercase;
+}
+
+.standard-content p {
+  max-inline-size: 60ch;
+  font-size: clamp(1.04rem, 1.65vw, 1.34rem);
+}
+
+.press-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 44%);
+  gap: clamp(1.7rem, 5vw, 5rem);
+  align-items: center;
+}
+
+.standard-content .button-row {
+  margin-block-start: 1.5rem;
+}
+
+.privacy-content {
+  display: grid;
+  gap: clamp(2.4rem, 6vw, 5rem);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html[data-scroll-origin] .rico-inner :is(.video-card, .press-content, .privacy-content section) {
+    --remaining: calc(1 - var(--scroll-enter, 1));
+    opacity: calc(1 - var(--remaining) * .44);
+    translate: 0 calc(var(--remaining) * clamp(1.25rem, 4.4vh, 2.8rem));
+  }
+
+  html[data-scroll-origin] .rico-inner :is(.video-card, .press-content, .privacy-content section):focus-within {
+    opacity: 1;
+  }
+
+  html[data-scroll-origin] .rico-inner .video-card__image img {
+    object-position: center calc(46% + var(--scroll-pass, .5) * 8%);
+  }
+}
+
+@media (max-width: 58rem) {
+  .video-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .rico-home .tracks__body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .rico-home .track-portrait {
+    display: none;
+  }
+}
+
+@media (max-width: 42rem) {
+  html:not(.enhanced) .release-fan {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .rico-home .hero {
+    min-block-size: min(43rem, 100svh);
+  }
+
+  .rico-home .hero__title {
+    font-size: clamp(6.3rem, min(29vw, 23vh), 13rem);
+  }
+
+  .rico-home .track-list,
+  .video-grid,
+  .press-content {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .video-card--featured {
+    grid-template: auto auto / minmax(0, 1fr);
+  }
+
+  .video-shelf > .display-title {
+    --title-size: clamp(4rem, 15vw, 7rem);
+  }
+
+  .rico-home .footer__base {
+    padding-inline-end: 0;
+  }
+
+  .footer__base > div {
+    justify-content: end;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .video-card__image img,
+  .video-card__image .record-play {
+    transition: none;
+  }
+
+  .video-card__image:is(:hover, :focus-visible) img {
+    transform: none;
+  }
+}
